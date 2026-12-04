@@ -1,0 +1,11 @@
+{
+  "name": "one-day-one-page-2026-12-04",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One image that sums up the world's news of Friday 4 December 2026.",
+  "scripts": {
+    "build": "node tools/page.mjs && sh tools/shot.sh",
+    "entry": "node main.ts"
+  }
+}
